@@ -1,1 +1,0 @@
-/usr/bin/c++ -O3 -Wall CMakeFiles/exchange.dir/src/server/exchange_simulator.cpp.o -o exchange 

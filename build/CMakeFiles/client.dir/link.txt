@@ -1,1 +1,0 @@
-/usr/bin/c++ -O3 -Wall CMakeFiles/client.dir/src/client/feed_handler.cpp.o -o client 
